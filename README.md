@@ -22,6 +22,6 @@ My projects usually start with a question I can’t answer by looking at a chart
 
 ## Certifications & Credentials
 
-Verified credential links will be added here.
+
 
 <!-- Add a certificate using [Credential name](https://verification-link.example) when its verification link is available. -->
