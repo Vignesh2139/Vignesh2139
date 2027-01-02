@@ -3,7 +3,7 @@
 My projects usually start with a question I can’t answer by looking at a chart.
 
 <p align="center">
-  <a href="https://vigneshs.pages.dev/"><img src="assets/portfolio.svg" width="108" alt="Portfolio"></a>
+  
   <a href="https://www.linkedin.com/in/vignesh-s-64a88b305/"><img src="assets/linkedin.svg" width="108" alt="LinkedIn"></a>
   <a href="https://t.me/Vigneshs2139"><img src="assets/telegram.svg" width="108" alt="Telegram"></a>
 </p>
